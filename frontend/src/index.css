@@ -1,0 +1,66 @@
+/* :root {
+  --bg: #f6f4fb;
+  --surface: #ffffff;
+  --text: #3b3552;
+  --muted: #6e6889;
+  --primary: #7c6cd6;
+  --primary-strong: #6b5bc7;
+  --accent: #f4a6b8;
+  --border: #e6e1f3;
+} */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+a{
+
+  color: var(--primary-strong) !important;
+  }
+.text-muted {
+  color: var(--muted) !important;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.nav-link{
+  color: var(--muted);
+  margin-left: 40px;
+}
+.nav-link:hover{
+  color: var(--primary-strong) !important;
+}
+.border-bottom{
+  border-bottom: 1px solid var(--border);
+}
+
+#supportHero{
+  background-color: rgb(56, 126, 209);
+  color: white;
+}
+
+#supportHero a{
+  color: white;
+}
+
+#supportWrapper{
+  display: flex;
+  justify-content: space-between;
+  margin: 0 150px;
+}
+
+#supportHero input{
+  padding: 20px 50px;
+  width: 100%;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+}
